@@ -1,138 +1,289 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Developer Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav class="navbar">
-      <a href="#" class="logo">MUBEEN<span>.</span></a>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <p class="intro">Hello, World! I am MUBEEN.</p>
-        <h1>
-          Creative<br>Developer<span>.</span>
-        </h1>
-        <p class="hero-description">
-          I create digital experiences through code, creativity and curiosity.
-        </p>
-        <a href="#projects" class="hero-btn">
-          Explore My work.
-        </a>
-      </div>
+    <header>
+        <!-- Navbar -->
+        <nav class="navbar">
+            <a href="#" class="logo">MUBEEN<span>.</span></a>
 
-      <div class="hero-image">
-        <div class="image-circle"></div>
-        <img src="images/AESTHETIC 4K LOGO.jpg" alt="ILLUSTRATION">
-        <span class="decorative-text">CREATIVITY × CODE</span>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-      </div>
+    <main>
 
-      <div class="hero-footer">
-        <span>Based in PAKISTAN.</span>
-        <span>Frontend Developer.</span>
-      </div>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
 
-    </section>
+            <div class="hero-content">
+                <p class="intro">Hello, World! I am MUBEEN.</p>
 
-    <section id="about" class="about">
+                <h1>
+                    Creative<br>Developer<span>.</span>
+                </h1>
 
-    <div class="about-heading">
-        <p class="section-label">GET TO KNOW ME</p>
-        <h2>About Me<span>.</span></h2>
-    </div>
+                <p class="hero-description">
+                    I create digital experiences through code,
+                    creativity and curiosity.
+                </p>
 
-    <div class="about-grid">
+                <a href="#projects" class="hero-btn">
+                    Explore My work.
+                </a>
+            </div>
 
-        <div class="about-text">
-            <h3>Turning ideas into digital experiences.</h3>
+            <!-- Image Section -->
+            <div class="hero-image">
+                <div class="image-circle"></div>
+
+                <img
+                    src="images/hero.png"
+                    alt="Creative developer illustration"
+                >
+
+                <span class="decorative-text">
+                    CREATIVITY × CODE
+                </span>
+            </div>
+
+            <!-- Hero Footer -->
+            <div class="hero-footer">
+                <span>Based in PAKISTAN.</span>
+                <span>Frontend Developer.</span>
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+
+            <div class="about-heading">
+                <p class="section-label">GET TO KNOW ME</p>
+                <h2>About Me<span>.</span></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+                    <h3>Turning ideas into digital experiences.</h3>
+
+                    <p>
+                        I'm a Computer Science graduate with an interest
+                        in frontend development and creative problem-solving.
+                        I enjoy building clean, interactive and user-friendly
+                        web experiences.
+                    </p>
+
+                    <p>
+                        I'm continuously improving my skills through
+                        hands-on projects, learning new technologies
+                        and exploring creative ways to bring ideas to life.
+                    </p>
+                </div>
+
+                <!-- About Cards -->
+                <div class="about-card">
+
+                    <div class="about-info">
+                        <span>EDUCATION</span>
+                        <h3>BS Computer Science</h3>
+                    </div>
+
+                    <div class="about-info">
+                        <span>FOCUS</span>
+                        <h3>Frontend Development</h3>
+                    </div>
+
+                    <div class="about-info">
+                        <span>CURRENTLY LEARNING</span>
+                        <h3>Building through practice</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- About Skills -->
+            <div class="about-skills">
+                <p>TECHNOLOGIES I WORK WITH</p>
+
+                <div class="skill-list">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Vite</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+
+            <div class="projects-heading">
+                <p class="section-label">MY RECENT WORK</p>
+                <h2>Selected Work<span>.</span></h2>
+
+                <p class="projects-intro">
+                    A collection of projects built while learning,
+                    experimenting and improving my development skills.
+                </p>
+            </div>
+
+            <!-- Projects List -->
+            <div class="project-list">
+
+                <!-- Project 01 -->
+                <div class="project-card">
+
+                    <div class="project-number">01 / 02</div>
+
+                    <div class="project-details">
+                        <h3>NOVA STUDIO</h3>
+
+                        <p>
+                            A creative agency website built with
+                            HTML, CSS and JavaScript.
+                        </p>
+
+                        <div class="project-links">
+                            <a
+                                href="https://mubeen-lab.github.io/NOVA-STUDIO/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Live Preview &#8599;
+                            </a>
+
+                            <a
+                                href="https://github.com/Mubeen-lab/NOVA-STUDIO"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                GitHub &#8599;
+                            </a>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="project-action">
+                        <span>WEB APPLICATION</span>
+                        <span class="project-arrow">&#8599;</span>
+                    </div>
+
+                </div>
+
+                <!-- Project 02 -->
+                <div class="project-card">
+
+                    <div class="project-number">02 / 02</div>
+
+                    <div class="project-details">
+                        <h3>NOVA STORE</h3>
+
+                        <p>
+                            A responsive e-commerce website built with
+                            React and Vite, featuring product browsing,
+                            category filtering and shopping cart functionality.
+                        </p>
+
+                        <div class="project-links">
+                            <a
+                                href="https://mubeen-lab.github.io/ecommerce-store/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Live Preview &#8599;
+                            </a>
+
+                            <a
+                                href="https://github.com/Mubeen-lab/ecommerce-store"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                GitHub &#8599;
+                            </a>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Vite</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="project-action">
+                        <span>WEB APPLICATION</span>
+                        <span class="project-arrow">&#8599;</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+
+            <h2>Contact Me</h2>
 
             <p>
-                I'm a Computer Science graduate with an interest
-                in frontend development and creative problem-solving.
-                I enjoy building clean, interactive and user-friendly
-                web experiences.
+                Have a project or opportunity in mind?
+                Feel free to get in touch.
             </p>
 
-            <p>
-                I'm continuously improving my skills through
-                hands-on projects, learning new technologies
-                and exploring creative ways to bring ideas to life.
-            </p>
-        </div>
-
-        <div class="about-card">
-            <div class="about-info">
-                <span>EDUCATION</span>
-                <h3>BS Computer Science</h3>
+            <div class="contact-info">
+                <p>
+                    Email:
+                    <a href="mailto:mubeenanwar758@gmail.com">
+                        mubeenanwar758@gmail.com
+                    </a>
+                </p>
             </div>
 
-            <div class="about-info">
-                <span>FOCUS</span>
-                <h3>Frontend Development</h3>
+            <div class="social-links">
+                <a
+                    href="https://github.com/Mubeen-lab"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
             </div>
 
-            <div class="about-info">
-                <span>CURRENTLY LEARNING</span>
-                <h3>Building through practice</h3>
-            </div>
-        </div>
+        </section>
 
-    </div>
+    </main>
 
-    <div class="about-skills">
-        <p>TECHNOLOGIES I WORK WITH</p>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>© 2026 MUBEEN. All rights reserved.</p>
+    </footer>
 
-        <div class="skill-list">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Git</span>
-            <span>GitHub</span>
-        </div>
-    </div>
+    <script src="script.js"></script>
 
-</section>
-
-    <section id="projects" class="projects">
-      <h2>Selected Work.</h2>
-      <p>My Projects will go here.</p>
-    </section>
-
-    
-<section id="contact" class="contact">
-    <h2>Contact Me</h2>
-    <p>Have a project or opportunity in mind? Feel free to get in touch.</p>
-
-    <div class="contact-info">
-        <p>Email: 
-    <a href="mailto:mubeenanwar758@gmail.com">
-        mubeenanwar758@gmail.com
-    </a>
-</p>
-    </div>
-    <div class="social-links">
-    <a href="https://github.com/Mubeen-lab" target="_blank">GitHub</a>
-    </div>
-</section>
-
-
-  </main>
-
-  <script src="script.js"></script>
-  
 </body>
 </html>
